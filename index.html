@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173a50">
+  <meta name="description" content="Kawakib Haramain Visa Operations">
+  <title>Kawakib Haramain — Visa Operations v0.5</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Kawakib Haramain">
+        <span class="brand-mark">KH</span>
+        <span class="brand-copy"><strong>KAWAKIB HARAMAIN</strong><small>VISA OPERATIONS</small></span>
+      </a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button class="nav-link active" data-page="dashboard"><span>▦</span> Ringkasan</button>
+        <button class="nav-link" data-page="clients"><span>♙</span> Database klien</button>
+        <button class="nav-link" data-page="parts"><span>▤</span> Part management</button>
+        <button class="nav-link" data-page="reports"><span>☷</span> Format & laporan</button>
+        <button class="nav-link" data-page="upload"><span>⇧</span> Upload & AI Scan</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Prototype lokal v0.5<small>Data tersimpan di browser ini</small></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><div class="eyebrow">KAWAKIB HARAMAIN / OPERATIONS</div><h1 id="pageTitle">Ringkasan</h1></div>
+        <div class="topbar-actions"><span class="demo-badge">VERSION 0.5</span><button class="button button-primary" id="quickAddClient">+ Klien</button></div>
+      </header>
+      <div id="pageContent" aria-live="polite">
+        <section class="card"><strong>Memuat aplikasi...</strong><p class="hint">Pastikan seluruh file berada dalam satu folder.</p></section>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./config.js"></script>
+  <script src="./data.js"></script>
+  <script src="./scanner.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
